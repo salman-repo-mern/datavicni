@@ -1,0 +1,71 @@
+:root {
+  --card-bg: #ffffff;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --primary-color: #007BFF;
+}
+
+#home{
+  height: 100vh;
+    position: relative;
+  z-index: 2;
+  padding: 2rem;
+  margin-top: 50px;
+}
+
+
+.content-area h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  background: linear-gradient(to right, #f84045, rgb(255, 138, 5));   
+  -webkit-background-clip: text; 
+  background-clip: text;
+    color: transparent; 
+  font-weight: 700;
+}
+
+/* Grid layout */
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.grid-item {
+  background-color: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px var(--shadow-color);
+  text-align: center;
+}
+
+.grid-item h3 {
+  margin-bottom: 1rem;
+}
+
+.cta-button {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #0056b3;
+}
+
+@media (min-width: 768px) {
+  .content-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .content-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

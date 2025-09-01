@@ -1,0 +1,22 @@
+.about {
+  margin-top: 50px;
+  padding: 3rem 2rem;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2rem;
+  color: #007bff;
+  margin-bottom: 1rem;
+  background-image: linear-gradient(to right, #f94449, #f84045); 
+  background-clip: text; 
+  background-clip: text;
+  color: transparent; 
+  font-weight: 700;
+}
+
+#about{
+  height: 100vh;
+}

@@ -1,0 +1,36 @@
+.services {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+.services h2{
+  background-image: linear-gradient(to right, #f94449, #f84045); 
+  background-clip: text; 
+  color: transparent; 
+  font-weight: 700;
+}
+
+.service-list {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #007bff;
+  margin-bottom: 0.8rem;
+}
